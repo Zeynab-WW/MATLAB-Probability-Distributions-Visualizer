@@ -15,6 +15,8 @@ An interactive MATLAB application designed to visualize continuous and discrete 
 * **CDF/CMF Tracking:** Toggle and overlay Cumulative Distribution Functions dynamically on top of density plots.
 * **Interactive UI:** Smooth transitions, auto-scaling axis bounds, and clean layout built with MATLAB App Designer.
 
+<img width="1247" height="901" alt="demo" src="https://github.com/user-attachments/assets/06c156a3-5759-4f3c-b9fe-c5228104a51c" />
+
 ---
 
 ## 🛠️ Requirements
